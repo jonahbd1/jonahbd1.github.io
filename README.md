@@ -1,18 +1,21 @@
 # jonahbd1.github.io
 
-Public GitHub Pages website. The homepage is plain HTML with `site.css` and
-`site.js`; it needs no local build or Python runtime. Pages publishes the root
-of `main`. Historical Jekyll starter pages are excluded by `_config.yml`.
+Public GitHub Pages website. The homepage is a single plain HTML file with
+inline styles; it needs no local build or Python runtime. Pages publishes the
+root of `main`. Historical Jekyll starter pages are excluded by `_config.yml`.
 
-## Publications workflow
+## Publications
 
-The private applications repository owns reviewed publication selections,
-public summaries, status and dated INSPIRE metadata. Its supported
-`scripts/sync_profile.py` command renders the marked publication section of
-`index.html` in this Airy layout. Its ignored local integration configuration
-identifies this public checkout. The sync neither commits nor pushes.
+The publications list loads in the visitor's browser from the INSPIRE API
+(author record 2134916). It shows articles from 2025 onward, newest first. The
+static list inside `<ul id="publications">` is the fallback shown when INSPIRE
+cannot be reached; refresh it occasionally so it stays close to the live list.
 
-Do not hand-edit between `PUBLICATIONS-START` and `PUBLICATIONS-END`. Keep private
-profile sources, provenance and CV PDFs outside this public repository. The
-weekly daily review proposes coordinated website/profile/CV changes before
-editing; publication requires a separate explicit request.
+## Talks
+
+Talks are written by hand in `index.html` and mirror the CV's "Invited
+seminars" and "Talks at conferences and workshops" sections in the private
+applications repository.
+
+Keep private profile sources, provenance and CV PDFs outside this public
+repository. Publication requires a separate explicit request.
